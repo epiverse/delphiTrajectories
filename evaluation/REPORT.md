@@ -110,7 +110,7 @@ The 60 browser steady-state warm-up executions (10 model-only and 10 SDK end-to-
 | Backend | In-page after session MB | In-page after rollout MB | Idle Chrome RSS MB | Peak Chrome RSS MB | Incremental peak RSS MB |
 |---|---:|---:|---:|---:|---:|
 | Wasm | 44.916 | 45.155 | 924.778 | 1269.072 | 344.293 |
-| WebGPU | 38.179 | 38.576 | 928.465 | 1581.449 | 652.984 |
+| WebGPU | 38.179 | 38.576 | 926.9 | 1557.3 | 630.4 |
 
 ### Methods insertion
 
